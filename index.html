@@ -3,645 +3,369 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Betelhem Wondale | Portfolio</title>
-
-    <link rel="stylesheet" href="styles.css" />
-
+    <meta
+      name="description"
+      content="Betelhem Wondale is a software developer building thoughtful web, mobile, and backend applications."
+    />
+    <meta name="theme-color" content="#faf9f6" />
+    <title>Betelhem Wondale — Software Developer</title>
+    <link rel="icon" type="image/jpeg" href="DSC_0468.JPG" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-
-    <!-- Google Fonts: Inter & Outfit -->
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;600;700;800;900&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
-
-    <!-- FAVICON -->
-    <link rel="icon" type="image/png" href="DSC_0468.JPG" />
+    <link rel="stylesheet" href="styles.css" />
   </head>
-
   <body>
-    <!-- Ambient Background Elements -->
-    <div class="ambient-bg">
-      <div class="blob blob-1"></div>
-      <div class="blob blob-2"></div>
-      <div class="blob blob-3"></div>
-    </div>
-
-    <!-- HEADER -->
+    <a class="skip-link" href="#main">Skip to content</a>
     <header class="site-header">
       <div class="container header-inner">
-        <a href="#home" class="brand">Betelhem</a>
-
-        <nav class="nav-menu" aria-label="Primary navigation">
-          <a href="#about">About</a>
-          <a href="#experience">Experience</a>
-          <a href="#skills">Skills</a>
-          <a href="#projects">Projects</a>
-          <a href="#contact">Contact</a>
-        </nav>
-
+        <a class="brand" href="#home" aria-label="Betelhem Wondale, home">
+          <span class="brand-mark">BW</span>
+          <span>Betelhem Wondale</span>
+        </a>
         <button
-          class="theme-toggle"
-          id="themeToggle"
-          aria-label="Toggle theme"
+          class="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="primary-navigation"
+          aria-label="Open navigation menu"
         >
-          <!-- Sun Icon -->
-          <svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <circle cx="12" cy="12" r="5"></circle>
-            <line x1="12" y1="1" x2="12" y2="3"></line>
-            <line x1="12" y1="21" x2="12" y2="23"></line>
-            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
-            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
-            <line x1="1" y1="12" x2="3" y2="12"></line>
-            <line x1="21" y1="12" x2="23" y2="12"></line>
-            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
-            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
-          </svg>
-          <!-- Moon Icon -->
-          <svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
-          </svg>
+          <span></span><span></span>
         </button>
+        <nav class="nav-menu" id="primary-navigation" aria-label="Primary navigation">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#projects">Projects</a>
+          <a href="#skills">Skills</a>
+          <a href="#experience">Experience</a>
+          <a class="nav-contact" href="#contact">Let’s talk <span aria-hidden="true">↗</span></a>
+        </nav>
       </div>
     </header>
 
-    <!-- MAIN -->
-    <main>
-      <!-- HERO -->
+    <main id="main">
       <section class="hero" id="home">
-        <div class="container hero-wrapper">
-          <div class="hero-content">
-            <div class="status-badge">
-              <span class="status-dot"></span>
-              <span>Available for Internships</span>
-            </div>
-
-            <p class="eyebrow">Hello, I'm</p>
-
-            <h1>Betelhem <span class="gradient-text">Wondale</span></h1>
-
-            <p class="hero-copy">
-              Software Engineering student and aspiring Backend Developer with
-              experience in UI/UX design, REST APIs, and database integration.
-              Passionate about building scalable and user-focused digital
-              experiences.
+        <div class="container hero-layout">
+          <div class="hero-copy reveal">
+            <p class="eyebrow"><span class="eyebrow-line"></span> Software Developer · Addis Ababa</p>
+            <h1>Building thoughtful digital solutions <span>through code.</span></h1>
+            <p class="hero-intro">
+              I'm a Software Developer passionate about turning ideas into practical,
+              reliable, and meaningful software experiences. I work across frontend
+              and backend technologies, building applications that solve real problems.
             </p>
-
             <div class="hero-actions">
-              <a class="button primary" href="#projects">
-                View Projects
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-                  <line x1="5" y1="12" x2="19" y2="12"></line>
-                  <polyline points="12 5 19 12 12 19"></polyline>
-                </svg>
-              </a>
-
-              <a class="button secondary" href="#contact">
-                Contact Me
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
-                  <polyline points="22,6 12,13 2,6"></polyline>
-                </svg>
-              </a>
-
-              <a class="button outline" href="Betty's resume.pdf" download>
-                Download Resume
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
-                  <polyline points="7 10 12 15 17 10"></polyline>
-                  <line x1="12" y1="15" x2="12" y2="3"></line>
-                </svg>
-              </a>
+              <a class="button button-primary" href="#projects">View my work <span aria-hidden="true">↗</span></a>
+              <a class="button button-text" href="#contact">Let’s connect <span aria-hidden="true">→</span></a>
+            </div>
+            <div class="hero-socials" aria-label="Social profiles">
+              <a href="https://github.com/Betelhemze" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+              <a href="https://www.linkedin.com/in/betelhem-wondale/" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+              <a href="Betty's%20resume.pdf" download>Résumé <span aria-hidden="true">↓</span></a>
             </div>
           </div>
+          <div class="hero-visual reveal" aria-label="Portrait and software design illustration">
+            <div class="visual-grid" aria-hidden="true"></div>
+            <div class="portrait-frame">
+              <img src="photo.png" alt="Betelhem Wondale" fetchpriority="high" />
+            </div>
+            <div class="code-note note-top" aria-hidden="true">
+              <span class="note-dot"></span> thoughtful by design
+            </div>
+            <div class="code-note note-bottom" aria-hidden="true">
+              <span class="code-bracket">&lt;/&gt;</span>
+              <span>ideas into<br /><strong>working software</strong></span>
+            </div>
+            <span class="visual-index" aria-hidden="true">01 / BUILDER</span>
+          </div>
+        </div>
+        <a class="scroll-cue" href="#about"><span></span> Scroll to explore</a>
+      </section>
 
-          <div class="hero-image">
-            <div class="image-glow-ring"></div>
-            <img src="photo.png" alt="Betelhem Wondale - Software Engineer & UI/UX Designer" class="profile-photo" />
+      <section class="section about-section" id="about">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow"><span class="eyebrow-line"></span> A little about me</p>
+            <h2>Curiosity, craft, and a focus on <span>what matters.</span></h2>
+          </div>
+          <div class="about-layout">
+            <div class="about-copy reveal">
+              <p>
+                I’m a software developer who enjoys understanding how things work
+                and making technology more useful to the people who rely on it.
+                My experience spans collaborative web and mobile projects, from
+                shaping an interface to connecting APIs and data behind it.
+              </p>
+              <p>
+                I’m especially drawn to backend systems and application
+                architecture, and I’ve explored integrating AI capabilities into
+                practical products. I care about accessibility and inclusive
+                experiences, too—including technology that works across
+                languages and different ways of learning.
+              </p>
+              <p>
+                I learn by building, asking questions, and working through
+                problems with others. I value thoughtful decisions, clear
+                communication, and steady progress over unnecessary complexity.
+              </p>
+            </div>
+            <aside class="about-aside reveal">
+              <span class="aside-kicker">How I like to work</span>
+              <div><span>01</span><p>Understand the real problem</p></div>
+              <div><span>02</span><p>Build with people in mind</p></div>
+              <div><span>03</span><p>Keep learning, keep refining</p></div>
+              <a href="#experience" class="inline-link">More about my journey <span aria-hidden="true">→</span></a>
+            </aside>
           </div>
         </div>
       </section>
 
-      <!-- ABOUT -->
-      <section class="section about" id="about">
-        <div class="container section-grid">
-          <div>
-            <span class="section-label">About Me</span>
-
-            <h2>Building user-focused digital products.</h2>
-
-            <p>
-              I am a Software Engineering student at Addis Ababa Science and
-              Technology University with hands-on experience in backend
-              development and UI/UX design.
+      <section class="section projects-section" id="projects">
+        <div class="container">
+          <div class="section-heading section-heading-row reveal">
+            <div>
+              <p class="eyebrow"><span class="eyebrow-line"></span> Selected projects</p>
+              <h2>Thoughtful work.<br /><span>Real-world context.</span></h2>
+            </div>
+            <p class="heading-aside">
+              A selection of web, mobile, and platform work exploring useful
+              software, inclusive experiences, and considered engineering.
             </p>
-
-            <p style="margin-top: 1.5rem;">
-              I have worked on collaborative projects involving Node.js,
-              Express, REST APIs, MongoDB, and interface design using Figma. I
-              enjoy combining problem-solving with creativity to build scalable
-              and intuitive applications.
-            </p>
           </div>
 
-          <div class="about-stats">
-            <div>
-              <strong>2+</strong>
-              <span>Internship Experiences</span>
-              <p>Hands-on industry training</p>
-            </div>
-
-            <div>
-              <strong>Backend</strong>
-              <span>API & Database Development</span>
-              <p>Node.js, Express, MongoDB</p>
-            </div>
-
-            <div>
-              <strong>UI/UX</strong>
-              <span>User-Centered Design</span>
-              <p>Figma Wireframes & Prototyping</p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- EXPERIENCE -->
-      <section class="section experience" id="experience">
-        <div class="container">
-          <span class="section-label">Experience</span>
-
-          <h2>Internships & Professional Experience</h2>
-
-          <div class="timeline">
-            <!-- EXPERIENCE 1 -->
-            <div class="timeline-item">
-              <div class="timeline-date">
-                June 2024 – Sept 2024
+          <div class="project-list">
+            <article class="project-case reveal" id="project-parrot">
+              <div class="project-art art-parrot" aria-hidden="true">
+                <div class="mock-window">
+                  <div class="mock-top"><span></span><span></span><span></span><b>PARROT / RESEARCH</b></div>
+                  <div class="parrot-layout">
+                    <div class="mock-sidebar"><i></i><i></i><i></i><i></i></div>
+                    <div class="parrot-board">
+                      <span class="mock-caption">WORKSPACE / FIELD STUDY 04</span>
+                      <strong>Research,<br />in one place.</strong>
+                      <div class="workflow"><span>Transcribe</span><b>→</b><span>Translate</span><b>→</b><span>Understand</span></div>
+                      <div class="mock-chart"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+                    </div>
+                  </div>
+                </div>
+                <span class="art-label">01 — RESEARCH OPERATIONS</span>
               </div>
-
-              <div class="timeline-content">
-                <h3>UI/UX Designer — Kefita Technology PLC</h3>
-
-                <p>
-                  Focused on improving user interaction and visual experiences
-                  through modern UI/UX practices.
+              <div class="project-info">
+                <div class="project-title-line"><span class="project-number">01</span><span class="project-kind">Research platform</span></div>
+                <h3>Parrot</h3>
+                <p class="project-summary">
+                  A research services platform designed to bring transcription,
+                  translation, thematic coding, and secure research data
+                  management into a connected workflow.
                 </p>
-
-                <ul>
-                  <li>
-                    Created wireframes and prototypes for stakeholder reviews.
-                  </li>
-
-                  <li>
-                    Improved interface usability and visual consistency.
-                  </li>
-
-                  <li>
-                    Collaborated with teams to enhance user experience.
-                  </li>
-                </ul>
+                <div class="tag-list"><span>React</span><span>NestJS</span><span>PostgreSQL</span><span>Gemini / Vertex AI</span></div>
+                <details class="case-details">
+                  <summary>Explore the case study <span aria-hidden="true">+</span></summary>
+                  <div class="case-body">
+                    <div><h4>The challenge</h4><p>Research workflows can involve multiple steps and sensitive material. Parrot is designed to support those activities through a more connected platform.</p></div>
+                    <div><h4>My contribution</h4><p>Research workflow management, backend and API development, database integration, AI-assisted processing, and dashboard data visualization.</p></div>
+                    <div><h4>Technology</h4><p>React, NestJS, PostgreSQL, and Google Gemini / Vertex AI.</p></div>
+                  </div>
+                </details>
               </div>
-            </div>
-            
-            <div class="timeline-item">
-              <div class="timeline-date">
-                June 2025 – Sept 2025
+            </article>
+
+            <article class="project-case project-reverse reveal" id="project-voice4all">
+              <div class="project-art art-voice" aria-hidden="true">
+                <div class="voice-device">
+                  <div class="voice-top"><span>voice4all</span><span>EN · አማ</span></div>
+                  <span class="voice-label">YOUR LEARNING SPACE</span>
+                  <strong>Learn in<br />your own way.</strong>
+                  <div class="voice-answer">Hello! What would you like to explore today?</div>
+                  <div class="voice-wave"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+                  <div class="voice-input"><span>Ask a question...</span><b>↗</b></div>
+                </div>
+                <span class="art-label">02 — INCLUSIVE LEARNING</span>
               </div>
-
-              <div class="timeline-content">
-                <h3>INSA Summer camp Trainee</h3>
-
-                <p>
-                  Worked on real world projects and gained
-                  hands-on experience in full-stack web development,
-                  focusing on frontend and backend technologies,
-                   including Node.js, Express, REST APIs, and UI/UX design principles.
+              <div class="project-info">
+                <div class="project-title-line"><span class="project-number">02</span><span class="project-kind">Accessible education</span></div>
+                <h3>Voice4All</h3>
+                <p class="project-summary">
+                  An accessibility-focused learning platform designed to make
+                  digital education more inclusive through voice interaction
+                  and multilingual AI tutoring.
                 </p>
-
-                <ul>
-                  <li>
-                    Developed frontend interfaces and backend functionalities using React Node.js, Express, and REST APIs.
-                  </li>
-
-                  <li>
-                    Worked on wireframing and prototyping using figma
-                  </li>
-
-                  <li>
-                    Learned integration of frontend and backend components for seamless user experiences.
-                  </li>
-                  <li>
-                    Gained experience in collaborative project development 
-                  </li>
-                </ul>
+                <div class="tag-list"><span>JavaScript</span><span>Express.js</span><span>FastAPI</span><span>Text-to-speech</span><span>AI integration</span></div>
+                <details class="case-details">
+                  <summary>Explore the case study <span aria-hidden="true">+</span></summary>
+                  <div class="case-body">
+                    <div><h4>The challenge</h4><p>Digital learning should be more accessible to people with different needs and language preferences.</p></div>
+                    <div><h4>My contribution</h4><p>Accessible learning experiences, Amharic and English support, voice interaction, backend API integration, and deployment and service integration.</p></div>
+                    <div><h4>Technology</h4><p>JavaScript, Express.js, FastAPI, AI integration, and text-to-speech.</p></div>
+                  </div>
+                </details>
               </div>
-            </div>
+            </article>
 
-            <!-- EXPERIENCE 2 -->
-            <div class="timeline-item">
-              <div class="timeline-date">
-                March 2026 – Apr 2026
+            <article class="project-case reveal" id="project-mindspace">
+              <div class="project-art art-mindspace" aria-hidden="true">
+                <div class="phone-mock">
+                  <div class="phone-camera"></div>
+                  <div class="journal-date">TUESDAY · PRIVATE JOURNAL</div>
+                  <strong>A moment<br />for yourself.</strong>
+                  <div class="journal-rule"></div><div class="journal-rule short"></div>
+                  <div class="journal-prompt">What felt important today?</div>
+                  <div class="journal-lock"><span>◇</span> YOUR SPACE, YOURS</div>
+                </div>
+                <span class="art-label">03 — PRIVATE BY DESIGN</span>
               </div>
-
-              <div class="timeline-content">
-                <h3>Backend Developer — Prodigy InfoTech</h3>
-
-                <p>
-                  Worked on backend functionalities using modern JavaScript
-                  technologies and database integration.
+              <div class="project-info">
+                <div class="project-title-line"><span class="project-number">03</span><span class="project-kind">Mobile · Privacy</span></div>
+                <h3>Mindspace</h3>
+                <p class="project-summary">
+                  A private personal journaling mobile application exploring
+                  secure access and local-first storage for personal writing.
                 </p>
-
-                <ul>
-                  <li>
-                    Developed REST APIs using Node.js and Express.js.
-                  </li>
-
-                  <li>
-                    Worked with databases and backend architecture.
-                  </li>
-
-                  <li>
-                    Learned scalable and maintainable backend practices.
-                  </li>
-                </ul>
+                <div class="tag-list"><span>React Native</span><span>Expo</span><span>TypeScript</span><span>SQLite</span><span>SQLCipher</span><span>SecureStore</span></div>
+                <details class="case-details">
+                  <summary>Explore the case study <span aria-hidden="true">+</span></summary>
+                  <div class="case-body">
+                    <div><h4>Project direction</h4><p>A personal journaling experience centered on privacy, local data storage, and secure application access.</p></div>
+                    <div><h4>Technology</h4><p>React Native, Expo, TypeScript, SQLite, SQLCipher, and SecureStore.</p></div>
+                    <div><h4>Implementation status</h4><p>Project status and which features are implemented versus planned have not been specified. Add those details here before presenting individual features as complete.</p></div>
+                  </div>
+                </details>
               </div>
-            </div>
+            </article>
 
-            <!-- EXPERIENCE 3 -->
-            <div class="timeline-item">
-              <div class="timeline-date">
-                March 2026 – May 2026
+            <article class="project-case project-reverse reveal" id="project-document-verification">
+              <div class="project-art art-verify" aria-hidden="true">
+                <div class="verify-sheet">
+                  <div class="verify-brand"><span>DOCUMENT / 01</span><b>VERIFIED<span>•</span></b></div>
+                  <div class="verify-lines"><i></i><i></i><i></i><i></i></div>
+                  <div class="verify-footer"><span>SCAN TO VERIFY</span><div class="qr-grid"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+                </div>
+                <span class="art-label">04 — TRUSTED DOCUMENTS</span>
               </div>
-
-              <div class="timeline-content">
-                <h3>UI/UX Designer — Future Interns</h3>
-
-                <p>
-                  Designed user-focused web application interfaces and
-                  interactive experiences.
-                </p>
-
-                <ul>
-                  <li>
-                    Created prototypes and user flow structures.
-                  </li>
-
-                  <li>
-                    Designed responsive and intuitive interfaces.
-                  </li>
-
-                  <li>
-                    Collaborated on web-based product concepts.
-                  </li>
-                </ul>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- SKILLS -->
-      <section class="section skills" id="skills">
-        <div class="container">
-          <span class="section-label">Skills</span>
-
-          <h2>Technologies & Tools</h2>
-
-          <div class="skill-grid">
-            <div class="skill-card">
-              <h3>Backend Development</h3>
-              <div class="skill-list">
-                <span class="skill-badge">Node.js</span>
-                <span class="skill-badge">Express.js</span>
-                <span class="skill-badge">REST APIs</span>
-                <span class="skill-badge">MongoDB</span>
-                <span class="skill-badge">PostgreSQL</span>
-                <span class="skill-badge">SQL</span>
-                <span class="skill-badge">Render</span>
-              </div>
-            </div>
-
-            <div class="skill-card">
-              <h3>Frontend & UI</h3>
-              <div class="skill-list">
-                <span class="skill-badge">HTML</span>
-                <span class="skill-badge">CSS</span>
-                <span class="skill-badge">JavaScript</span>
-                <span class="skill-badge">React</span>
-                <span class="skill-badge">Responsive Design</span>
-                <span class="skill-badge">Figma</span>
-              </div>
-            </div>
-
-            <div class="skill-card">
-              <h3>Tools & Collaboration</h3>
-              <div class="skill-list">
-                <span class="skill-badge">Git</span>
-                <span class="skill-badge">GitHub</span>
-                <span class="skill-badge">VS Code</span>
-                <span class="skill-badge">Team Collaboration</span>
-                <span class="skill-badge">Problem Solving</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- PROJECTS -->
-      <section class="section projects" id="projects">
-        <div class="container">
-          <span class="section-label">Projects</span>
-
-          <h2>Featured Work & Projects</h2>
-
-          <div class="project-grid">
-            <!-- PROJECT 1: Secure Document Verification -->
-            <article class="project-card">
-              <div class="project-header">
+              <div class="project-info">
+                <div class="project-title-line"><span class="project-number">04</span><span class="project-kind">Verification workflow</span></div>
                 <h3>Secure Document Verification</h3>
-                <div class="project-icon">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:20px;height:20px;">
-                    <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
-                    <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
-                  </svg>
+                <p class="project-summary">
+                  A web-based solution for document verification, bringing
+                  authentication and QR-based checks into one workflow.
+                </p>
+                <div class="tag-list"><span>React</span><span>Node.js</span><span>Express</span><span>MongoDB</span><span>JWT</span><span>QR Code</span></div>
+                <details class="case-details">
+                  <summary>Explore the case study <span aria-hidden="true">+</span></summary>
+                  <div class="case-body">
+                    <div><h4>The challenge</h4><p>Make it possible to validate a document through a clear digital verification workflow.</p></div>
+                    <div><h4>My contribution</h4><p>Document verification workflows, QR-based verification, authentication, and backend integration.</p></div>
+                    <div><h4>Technology</h4><p>React, Node.js, Express, MongoDB, JWT, and QR Code.</p></div>
+                  </div>
+                </details>
+                <div class="project-links">
+                  <a href="https://github.com/Betelhemze/Secure-document-verification" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+                  <a href="https://www.figma.com/proto/rWM1aRdETHUcwpKIC2zLOi/Secure-document-verification?node-id=257-73&t=iznqY6NDm8LRBCpl-0&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=13%3A2" target="_blank" rel="noopener noreferrer">Prototype <span aria-hidden="true">↗</span></a>
+                  <a href="https://www.youtube.com/watch?v=wUUm5YETer8" target="_blank" rel="noopener noreferrer">Demo <span aria-hidden="true">↗</span></a>
                 </div>
-              </div>
-
-              <p>
-                Developed a secure document verification system using Node.js,
-                Express, and MongoDB, ensuring data integrity and user
-                authentication for reliable document validation.
-              </p>
-
-              <div class="project-tags">
-                <span class="project-tag">Node.js</span>
-                <span class="project-tag">Express</span>
-                <span class="project-tag">MongoDB</span>
-              </div>
-
-              <div class="project-links">
-                <a href="https://www.figma.com/proto/rWM1aRdETHUcwpKIC2zLOi/Secure-document-verification?node-id=257-73&t=iznqY6NDm8LRBCpl-0&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=13%3A2" target="_blank" rel="noopener noreferrer" class="link-btn">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5.5A3.5 3.5 0 0 1 8.5 2H12v7H8.5A3.5 3.5 0 0 1 5 5.5zM12 2h3.5a3.5 3.5 0 1 1-3.5 3.5V2zM12 12.5a3.5 3.5 0 1 1 7 0 3.5 3.5 0 1 1-7 0zM5 15.5A3.5 3.5 0 0 1 8.5 12H12v7H8.5A3.5 3.5 0 0 1 5 15.5zM12 12h3.5v7a3.5 3.5 0 1 1-3.5-3.5V12z"></path></svg>
-                  Prototype
-                </a>
-
-                <a href="https://www.youtube.com/watch?v=wUUm5YETer8" target="_blank" rel="noopener noreferrer" class="link-btn">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 0 0-1.95 1.96A29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58 2.78 2.78 0 0 0 1.95 1.96C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.96A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"></path><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02"></polygon></svg>
-                  Demo
-                </a>
-
-                <a href="https://github.com/Betelhemze/Secure-document-verification" target="_blank" rel="noopener noreferrer" class="link-btn secondary">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
-                  GitHub
-                </a>
               </div>
             </article>
 
-            <!-- PROJECT 2: Consultancy Firm UI -->
-            <article class="project-card">
-              <div class="project-header">
-                <h3>Consultancy Firm UI</h3>
-                <div class="project-icon">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:20px;height:20px;">
-                    <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
-                    <circle cx="9" cy="7" r="4"></circle>
-                    <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
-                    <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
-                  </svg>
+            <article class="project-case reveal" id="project-dhis2">
+              <div class="project-art art-dhis" aria-hidden="true">
+                <div class="report-preview">
+                  <div class="report-top"><span>DHIS2 / ANALYTICS</span><b>REPORT BUILDER</b></div>
+                  <div class="report-title">Advanced reports</div>
+                  <div class="report-subtitle">A clearer view of programme data</div>
+                  <div class="report-graph"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+                  <div class="report-footer"><span>JasperReports</span><span>Spring Boot</span><span>DHIS2</span></div>
                 </div>
+                <span class="art-label">05 — REPORTING INTEGRATION</span>
               </div>
-
-              <p>
-                Designed a user-friendly interface for a consultancy firm website
-                using Figma, focusing on modern aesthetics and intuitive
-                navigation.
-              </p>
-
-              <div class="project-tags">
-                <span class="project-tag">Figma</span>
-                <span class="project-tag">UI/UX</span>
-                <span class="project-tag">Prototyping</span>
-              </div>
-
-              <div class="project-links">
-                <a href="https://www.figma.com/proto/4yVOYzyopGz5teenAMsiZj/Consultancy-Firm-Website-UI?node-id=132-124&starting-point-node-id=132%3A124" target="_blank" rel="noopener noreferrer" class="link-btn">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5.5A3.5 3.5 0 0 1 8.5 2H12v7H8.5A3.5 3.5 0 0 1 5 5.5zM12 2h3.5a3.5 3.5 0 1 1-3.5 3.5V2zM12 12.5a3.5 3.5 0 1 1 7 0 3.5 3.5 0 1 1-7 0zM5 15.5A3.5 3.5 0 0 1 8.5 12H12v7H8.5A3.5 3.5 0 0 1 5 15.5zM12 12h3.5v7a3.5 3.5 0 1 1-3.5-3.5V12z"></path></svg>
-                  Prototype
-                </a>
-
-                <a href="https://github.com/Betelhemze/FUTURE_UX_01" target="_blank" rel="noopener noreferrer" class="link-btn secondary">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
-                  GitHub
-                </a>
+              <div class="project-info">
+                <div class="project-title-line"><span class="project-number">05</span><span class="project-kind">Reporting integration</span></div>
+                <h3>DHIS2 Jasper Advanced Reports</h3>
+                <p class="project-summary">
+                  An advanced reporting integration for the DHIS2 platform,
+                  focused on backend development and report generation.
+                </p>
+                <div class="tag-list"><span>Java</span><span>Spring Boot</span><span>JasperReports</span><span>DHIS2</span></div>
+                <details class="case-details">
+                  <summary>Explore the case study <span aria-hidden="true">+</span></summary>
+                  <div class="case-body">
+                    <div><h4>My contribution</h4><p>Reporting integration, backend development, and report generation within the DHIS2 platform.</p></div>
+                    <div><h4>Technology</h4><p>Java, Spring Boot, JasperReports, and DHIS2.</p></div>
+                  </div>
+                </details>
               </div>
             </article>
+          </div>
 
-            <!-- PROJECT 3: Fitness Center Booking -->
-            <article class="project-card">
-              <div class="project-header">
-                <h3>Fitness Center Appointment Booking UI</h3>
-                <div class="project-icon">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:20px;height:20px;">
-                    <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
-                    <line x1="16" y1="2" x2="16" y2="6"></line>
-                    <line x1="8" y1="2" x2="8" y2="6"></line>
-                    <line x1="3" y1="10" x2="21" y2="10"></line>
-                  </svg>
-                </div>
-              </div>
-
-              <p>
-                Designed and developed a user-friendly fitness center appointment booking interface
-                for streamlined digital participation and accessibility.
-              </p>
-
-              <div class="project-tags">
-                <span class="project-tag">Figma</span>
-                <span class="project-tag">UI/UX</span>
-                <span class="project-tag">Prototyping</span>
-              </div>
-
-              <div class="project-links">
-                <a href="https://www.figma.com/proto/pxScwx64pnHGLxdFwfnoYP/fitness-center-appointement-booking-UI?node-id=3-87&t=ijfZc5bEEscKhJqO-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=3%3A8" target="_blank" rel="noopener noreferrer" class="link-btn">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5.5A3.5 3.5 0 0 1 8.5 2H12v7H8.5A3.5 3.5 0 0 1 5 5.5zM12 2h3.5a3.5 3.5 0 1 1-3.5 3.5V2zM12 12.5a3.5 3.5 0 1 1 7 0 3.5 3.5 0 1 1-7 0zM5 15.5A3.5 3.5 0 0 1 8.5 12H12v7H8.5A3.5 3.5 0 0 1 5 15.5zM12 12h3.5v7a3.5 3.5 0 1 1-3.5-3.5V12z"></path></svg>
-                  Prototype
-                </a>
-
-                <a href="https://github.com/Betelhemze/FUTURE_UX_02" target="_blank" rel="noopener noreferrer" class="link-btn secondary">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
-                  GitHub
-                </a>
-              </div>
-            </article>
-
-            <!-- PROJECT 4: Her Link Mobile App -->
-            <article class="project-card">
-              <div class="project-header">
-                <h3>Her Link Mobile App</h3>
-                <div class="project-icon">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:20px;height:20px;">
-                    <rect x="5" y="2" width="14" height="20" rx="2" ry="2"></rect>
-                    <line x1="12" y1="18" x2="12.01" y2="18"></line>
-                  </svg>
-                </div>
-              </div>
-
-              <p>
-                Designed and developed a user-friendly mobile app for connecting women
-                with business collaborators and creating networking opportunities while 
-                fostering business growth.
-              </p>
-
-              <div class="project-tags">
-                <span class="project-tag">Flutter</span>
-                <span class="project-tag">Node.js</span>
-                <span class="project-tag">Render</span>
-              </div>
-
-              <div class="project-links">
-                <a href="https://www.youtube.com/watch?v=cwtYVs-RA30" target="_blank" rel="noopener noreferrer" class="link-btn">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 0 0-1.95 1.96A29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58 2.78 2.78 0 0 0 1.95 1.96C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.96A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"></path><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02"></polygon></svg>
-                  Demo
-                </a>
-
-                <a href="https://github.com/Betelhemze/herlink-app" target="_blank" rel="noopener noreferrer" class="link-btn secondary">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
-                  GitHub
-                </a>
-              </div>
-            </article>
-
-            <!-- PROJECT 5: Smart Trash can Backend -->
-            <article class="project-card">
-              <div class="project-header">
-                <h3>Smart Trash Can Backend</h3>
-                <div class="project-icon">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:20px;height:20px;">
-                    <polyline points="3 6 5 6 21 6"></polyline>
-                    <path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"></path>
-                    <line x1="10" y1="11" x2="10" y2="17"></line>
-                    <line x1="14" y1="11" x2="14" y2="17"></line>
-                  </svg>
-                </div>
-              </div>
-
-              <p>
-                Developed a robust backend IoT waste management system. Integrates
-                garbage fill-level sensors, coordinates pickup routes, and provides
-                real-time status updates and notifications.
-              </p>
-
-              <div class="project-tags">
-                <span class="project-tag">Node.js</span>
-                <span class="project-tag">MongoDB</span>
-                <span class="project-tag">Express.js</span>
-                <span class="project-tag">Render</span>
-              </div>
-
-              <div class="project-links">
-                <a href="https://github.com/Betelhemze/smart_trash_backend" target="_blank" rel="noopener noreferrer" class="link-btn secondary" style="flex:1;">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
-                  GitHub
-                </a>
-              </div>
-            </article>
-
-            <!-- PROJECT 6: Truck Expense and Profit Tracker -->
-            <article class="project-card">
-              <div class="project-header">
-                <h3>Truck Expense & Profit Tracker</h3>
-                <div class="project-icon">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:20px;height:20px;">
-                    <rect x="1" y="3" width="15" height="13"></rect>
-                    <polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon>
-                    <circle cx="5.5" cy="18.5" r="2.5"></circle>
-                    <circle cx="18.5" cy="18.5" r="2.5"></circle>
-                  </svg>
-                </div>
-              </div>
-
-              <p>
-                Designed and built a tracking system for logistics operations to monitor truck expenses,
-                including fuel, maintenance, and toll fees. Visualizes net profits, revenue, and efficiency metrics.
-              </p>
-
-              <div class="project-tags">
-                <span class="project-tag">React</span>
-                <span class="project-tag">Node.js</span>
-                <span class="project-tag">MongoDB</span>
-                <span class="project-tag">Chart.js</span>
-              </div>
-
-              <div class="project-links">
-                <a href="https://github.com/Betelhemze/truck_expense_tracker" target="_blank" rel="noopener noreferrer" class="link-btn secondary" style="flex:1;">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
-                  GitHub
-                </a>
-              </div>
-            </article>
+          <div class="more-work reveal">
+            <p class="eyebrow"><span class="eyebrow-line"></span> A few more things I’ve worked on</p>
+            <div class="more-work-list">
+              <a href="https://github.com/Betelhemze/herlink-app" target="_blank" rel="noopener noreferrer"><span>Her Link mobile app</span><span>Mobile · collaboration <b>↗</b></span></a>
+              <a href="https://github.com/Betelhemze/smart_trash_backend" target="_blank" rel="noopener noreferrer"><span>Smart Trash Can backend</span><span>Backend · IoT <b>↗</b></span></a>
+              <a href="https://github.com/Betelhemze/truck_expense_tracker" target="_blank" rel="noopener noreferrer"><span>Truck Expense & Profit Tracker</span><span>Full-stack · data <b>↗</b></span></a>
+              <a href="https://github.com/Betelhemze/FUTURE_UX_01" target="_blank" rel="noopener noreferrer"><span>Consultancy Firm UI</span><span>Interface design <b>↗</b></span></a>
+              <a href="https://github.com/Betelhemze/FUTURE_UX_02" target="_blank" rel="noopener noreferrer"><span>Fitness Center Booking UI</span><span>Interface design <b>↗</b></span></a>
+            </div>
           </div>
         </div>
       </section>
 
-      <!-- CONTACT -->
-      <section class="section contact" id="contact">
-        <div class="container contact-card">
-          <div>
-            <span class="section-label">Get In Touch</span>
-
-            <h2>Let's build something together.</h2>
-
-            <p>
-              I’m always open to internships, collaborations, and opportunities
-              to grow as a developer and designer.
-            </p>
-
-            <div class="contact-details">
-              <div>
-                <strong>Email</strong>
-                <p>betelhemwondale@gmail.com</p>
-              </div>
-
-              <div>
-                <strong>Location</strong>
-                <p>Addis Ababa, Ethiopia</p>
-              </div>
-            </div>
+      <section class="section skills-section" id="skills">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow"><span class="eyebrow-line"></span> Tools of the trade</p>
+            <h2>A practical toolkit for <span>building across layers.</span></h2>
+            <p class="section-intro">Technologies I’ve worked with across projects and continue to learn through practice.</p>
           </div>
+          <div class="skills-grid">
+            <article class="skill-group reveal"><span class="skill-index">01</span><div><h3>Frontend</h3><p>React · JavaScript · TypeScript · HTML · CSS</p></div></article>
+            <article class="skill-group reveal"><span class="skill-index">02</span><div><h3>Backend</h3><p>Node.js · Express.js · NestJS · Java · Spring Boot · Python</p></div></article>
+            <article class="skill-group reveal"><span class="skill-index">03</span><div><h3>Data</h3><p>PostgreSQL · MongoDB · SQLite</p></div></article>
+            <article class="skill-group reveal"><span class="skill-index">04</span><div><h3>Tools & platforms</h3><p>Git · GitHub · Docker · REST APIs · Expo · Cloud deployment</p></div></article>
+            <article class="skill-group reveal"><span class="skill-index">05</span><div><h3>AI & integration</h3><p>Gemini · Vertex AI · AI API integration</p></div></article>
+          </div>
+        </div>
+      </section>
 
-          <a
-            class="button primary"
-            href="mailto:betelhemwondale@gmail.com"
-          >
-            Email Me
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
-              <polyline points="22,6 12,13 2,6"></polyline>
-            </svg>
-          </a>
+      <section class="section experience-section" id="experience">
+        <div class="container">
+          <div class="section-heading section-heading-row reveal">
+            <div><p class="eyebrow"><span class="eyebrow-line"></span> The journey so far</p><h2>Learning by <span>doing.</span></h2></div>
+            <p class="heading-aside">A growing path through design, backend development, and collaborative software projects.</p>
+          </div>
+          <div class="journey-list">
+            <article class="journey-item reveal"><span class="journey-date">Jun — Sep 2024</span><div><h3>UI/UX Designer <span>· Kefita Technology PLC</span></h3><p>Created wireframes and prototypes for stakeholder reviews, and worked with a team to improve interface usability and visual consistency.</p></div><span class="journey-type">Experience</span></article>
+            <article class="journey-item reveal"><span class="journey-date">Jun — Sep 2025</span><div><h3>Summer Camp Trainee <span>· INSA</span></h3><p>Gained hands-on experience in full-stack web development, working with React, Node.js, Express, REST APIs, wireframing, and collaborative project development.</p></div><span class="journey-type">Training</span></article>
+            <article class="journey-item reveal"><span class="journey-date">Mar — Apr 2026</span><div><h3>Backend Developer <span>· Prodigy InfoTech</span></h3><p>Worked on REST APIs using Node.js and Express.js, database integration, and backend architecture.</p></div><span class="journey-type">Experience</span></article>
+            <article class="journey-item reveal"><span class="journey-date">Mar — May 2026</span><div><h3>UI/UX Designer <span>· Future Interns</span></h3><p>Designed user-focused web application interfaces, prototypes, and user flows, with attention to responsive and intuitive experiences.</p></div><span class="journey-type">Experience</span></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact-section" id="contact">
+        <div class="container contact-layout reveal">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-line"></span> Get in touch</p>
+            <h2>Have an idea?<br /><span>Let’s build something meaningful.</span></h2>
+          </div>
+          <div class="contact-aside">
+            <p>Open to thoughtful collaborations, new ideas, and opportunities to build useful software together.</p>
+            <a class="button button-light" href="mailto:betelhemwondale@gmail.com">Start a conversation <span aria-hidden="true">↗</span></a>
+            <a class="contact-email" href="mailto:betelhemwondale@gmail.com">betelhemwondale@gmail.com</a>
+            <p class="contact-location">Addis Ababa, Ethiopia</p>
+          </div>
         </div>
       </section>
     </main>
-
-    <!-- FOOTER -->
     <footer class="site-footer">
       <div class="container footer-inner">
-        <p>© 2026 Betelhem Wondale.</p>
-
-        <div class="social-links">
-          <a href="https://github.com/Betelhemze" target="_blank" rel="noopener noreferrer">
-            GitHub
-          </a>
-
-          <a href="https://www.linkedin.com/in/betelhem-wondale/" target="_blank" rel="noopener noreferrer">
-            LinkedIn
-          </a>
-        </div>
+        <a class="footer-brand" href="#home">Betelhem Wondale <span>© 2026</span></a>
+        <p>Thoughtful software, built with care.</p>
+        <div><a href="https://github.com/Betelhemze" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="https://www.linkedin.com/in/betelhem-wondale/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></div>
       </div>
     </footer>
-
     <script src="script.js"></script>
   </body>
 </html>

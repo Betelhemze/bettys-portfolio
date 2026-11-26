@@ -1,59 +1,52 @@
-const themeToggle = document.getElementById("themeToggle");
-const root = document.documentElement;
-const header = document.querySelector(".site-header");
+const menuToggle = document.querySelector(".menu-toggle");
+const navigation = document.querySelector(".nav-menu");
+const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
 
-// Theme management
-const currentTheme = localStorage.getItem("theme") || "light";
-root.setAttribute("data-theme", currentTheme);
+function closeMenu() {
+  menuToggle.setAttribute("aria-expanded", "false");
+  menuToggle.setAttribute("aria-label", "Open navigation menu");
+  navigation.classList.remove("is-open");
+  document.body.classList.remove("menu-open");
+}
 
-themeToggle.addEventListener("click", () => {
-  const nextTheme =
-    root.getAttribute("data-theme") === "dark" ? "light" : "dark";
-  root.setAttribute("data-theme", nextTheme);
-  localStorage.setItem("theme", nextTheme);
+menuToggle.addEventListener("click", () => {
+  const isOpen = menuToggle.getAttribute("aria-expanded") === "true";
+  menuToggle.setAttribute("aria-expanded", String(!isOpen));
+  menuToggle.setAttribute(
+    "aria-label",
+    isOpen ? "Open navigation menu" : "Close navigation menu",
+  );
+  navigation.classList.toggle("is-open", !isOpen);
+  document.body.classList.toggle("menu-open", !isOpen);
 });
 
-// Header scroll effect
-window.addEventListener("scroll", () => {
-  const scrollTop = window.scrollY;
-  if (scrollTop > 50) {
-    header.classList.add("scrolled");
-  } else {
-    header.classList.remove("scrolled");
+navigation.querySelectorAll("a").forEach((link) => {
+  link.addEventListener("click", closeMenu);
+});
+
+document.addEventListener("keydown", (event) => {
+  if (event.key === "Escape" && menuToggle.getAttribute("aria-expanded") === "true") {
+    closeMenu();
+    menuToggle.focus();
   }
 });
 
-// Intersection Observer for fade-in animations
-const observerOptions = {
-  threshold: 0.1,
-  rootMargin: "0px 0px -50px 0px",
-};
+if ("IntersectionObserver" in window && !reducedMotion.matches) {
+  const observer = new IntersectionObserver(
+    (entries, currentObserver) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("is-visible");
+          currentObserver.unobserve(entry.target);
+        }
+      });
+    },
+    { threshold: 0.12, rootMargin: "0px 0px -35px 0px" },
+  );
 
-const observer = new IntersectionObserver((entries) => {
-  entries.forEach((entry) => {
-    if (entry.isIntersecting) {
-      entry.target.style.animation = "fadeInUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards";
-      observer.unobserve(entry.target);
-    }
+  document.querySelectorAll(".reveal").forEach((element) => observer.observe(element));
+} else {
+  document.querySelectorAll(".reveal").forEach((element) => {
+    element.classList.add("is-visible");
   });
-}, observerOptions);
-
-// Observe cards for animation with staggered delay
-document
-  .querySelectorAll(".project-card, .skill-card, .about-stats div, .timeline-item")
-  .forEach((card, index) => {
-    card.style.opacity = "0";
-    card.style.animationDelay = `${index * 0.08}s`;
-    observer.observe(card);
-  });
-
-// Smooth scroll for navigation links
-document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
-  anchor.addEventListener("click", function (e) {
-    const href = this.getAttribute("href");
-    if (href !== "#" && document.querySelector(href)) {
-      e.preventDefault();
-      document.querySelector(href).scrollIntoView({ behavior: "smooth" });
-    }
-  });
-});
+}
